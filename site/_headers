@@ -1,0 +1,37 @@
+# Cloudflare Pages 缓存与安全头
+# 文档: https://developers.cloudflare.com/pages/configuration/headers/
+
+# ============ 首页 (短缓存，便于内容更新) ============
+/index.html
+  Cache-Control: public, max-age=3600
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; media-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/guide.html
+  Cache-Control: public, max-age=3600
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; media-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+
+# ============ JavaScript / CSS (长期缓存) ============
+/assets/*.js
+  Cache-Control: public, max-age=31536000, immutable
+  Content-Type: application/javascript; charset=utf-8
+
+/assets/*.css
+  Cache-Control: public, max-age=31536000, immutable
+  Content-Type: text/css; charset=utf-8
+
+# ============ 音频文件 (长期缓存 + Range 支持) ============
+/assets/audio/*
+  Cache-Control: public, max-age=604800
+  Accept-Ranges: bytes
+  Access-Control-Allow-Origin: *
+
+# ============ 数据文件 (中期缓存) ============
+/data/*
+  Cache-Control: public, max-age=86400
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *

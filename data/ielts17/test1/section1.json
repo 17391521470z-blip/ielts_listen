@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "book": "ielts17",
+    "test": 1,
+    "section": 1,
+    "title": "C17-T1 Part 1",
+    "topic": "Buckworth Conservation Group"
+  },
+  "audio": {
+    "src": "C:\\Users\\gugu_zhang\\Documents\\雅思资料\\音频\\ELT_IELTS17_t1_audio1.mp3"
+  },
+  "items": [
+    {
+      "id": 1,
+      "speaker": "Jan",
+      "text": "Oh hello. My name is Jan. Are you the right person to talk to about the Buckworth ____ Group?",
+      "blanks": [
+        { "key": "1-1", "answer": "conservation" }
+      ]
+    },
+    {
+      "id": 2,
+      "speaker": "Peter",
+      "text": "Yes, I'm Peter. I'm the ____.",
+      "blanks": [
+        { "key": "2-1", "answer": "secretary" }
+      ]
+    },
+    {
+      "id": 3,
+      "speaker": "Jan",
+      "text": "Good. I've just moved to this area, and I'm interested in ____. I was in a similar group where I used to live. Could you tell me something about your ____ please?",
+      "blanks": [
+        { "key": "3-1", "answer": "getting involved" },
+        { "key": "3-2", "answer": "activities" }
+      ]
+    },
+    {
+      "id": 4,
+      "speaker": "Peter",
+      "text": "Of course. Well, we have a ____ of regular activities and ____. One of the regular ones is trying to keep the beach free of litter. A few of us usually ____ a month on it, and it's awful how much there is to clear. I wish people would be more ____ and take it home with them.",
+      "blanks": [
+        { "key": "4-1", "answer": "mixture" },
+        { "key": "4-2", "answer": "special events" },
+        { "key": "4-3", "answer": "spend a couple of hours" },
+        { "key": "4-4", "answer": "responsible" }
+      ]
+    },
+    {
+      "id": 5,
+      "speaker": "Peter",
+      "text": "I'm afraid not, as they're ____ from the beach itself. You can take them along the ____, though. And children are welcome.",
+      "blanks": [
+        { "key": "5-1", "answer": "banned" },
+        { "key": "5-2", "answer": "cliffs" }
+      ]
+    },
+    {
+      "id": 6,
+      "speaker": "Peter",
+      "text": "We also manage a ____, and there's a lot to do there all year round. For example, because it's a popular place to visit, we spend a lot of time looking after the ____ and making sure they're in ____ for walking.",
+      "blanks": [
+        { "key": "6-1", "answer": "nature reserve" },
+        { "key": "6-2", "answer": "paths" },
+        { "key": "6-3", "answer": "good condition" }
+      ]
+    },
+    {
+      "id": 7,
+      "speaker": "Peter",
+      "text": "Good. And we have a programme of creating ____ there. We've just finished making and installing ____ for birds to use, and next we're going to work on encouraging insects — they're important for the ____ of the reserve.",
+      "blanks": [
+        { "key": "7-1", "answer": "new habitats" },
+        { "key": "7-2", "answer": "nesting boxes" },
+        { "key": "7-3", "answer": "biodiversity" }
+      ]
+    },
+    {
+      "id": 8,
+      "speaker": "Peter",
+      "text": "Oh, and we're also ____ a project to identify the different species of ____ that visit the ____. You might be interested in taking part in that.",
+      "blanks": [
+        { "key": "8-1", "answer": "running" },
+        { "key": "8-2", "answer": "butterflies" },
+        { "key": "8-3", "answer": "reserve" }
+      ]
+    },
+    {
+      "id": 9,
+      "speaker": "Peter",
+      "text": "Another job we're doing at the reserve is replacing the wall on the southern side, between the car park area and our woodshed. It was ____ in a storm last month.",
+      "blanks": [
+        { "key": "9-1", "answer": "badly damaged" }
+      ]
+    },
+    {
+      "id": 10,
+      "speaker": "Peter",
+      "text": "Then as I said, we have ____ of events as well, both at the weekend, and during the week.",
+      "blanks": [
+        { "key": "10-1", "answer": "a programme" }
+      ]
+    },
+    {
+      "id": 11,
+      "speaker": "Jan",
+      "text": "Right. I presume you have guided walks? I'd like to get to know the ____, as I'm new to the area.",
+      "blanks": [
+        { "key": "11-1", "answer": "local countryside" }
+      ]
+    },
+    {
+      "id": 12,
+      "speaker": "Peter",
+      "text": "Yes, we do. The island's a great place to ____. It's quite small, and it's got a range of habitats. It's also an ideal location for seeing seals just off the ____, or even on the beach.",
+      "blanks": [
+        { "key": "12-1", "answer": "explore" },
+        { "key": "12-2", "answer": "coast" }
+      ]
+    },
+    {
+      "id": 13,
+      "speaker": "Peter",
+      "text": "And of course it'll be wet walking across and back, so make sure your boots are ____.",
+      "blanks": [
+        { "key": "13-1", "answer": "waterproof" }
+      ]
+    },
+    {
+      "id": 14,
+      "speaker": "Peter",
+      "text": "Great. Then later this month we're having a one-day ____ in Hopton Wood.",
+      "blanks": [
+        { "key": "14-1", "answer": "woodwork session" }
+      ]
+    },
+    {
+      "id": 15,
+      "speaker": "Peter",
+      "text": "Definitely. There'll be a couple of ____ leading the session, and we keep the number of ____ down, so you'll get as much help as you need.",
+      "blanks": [
+        { "key": "15-1", "answer": "experts" },
+        { "key": "15-2", "answer": "participants" }
+      ]
+    },
+    {
+      "id": 16,
+      "speaker": "Peter",
+      "text": "You'll be starting with ____, and of course learning how to use the tools.",
+      "blanks": [
+        { "key": "16-1", "answer": "wooden spoons" }
+      ]
+    },
+    {
+      "id": 17,
+      "speaker": "Peter",
+      "text": "There's a ____ £35, including lunch, or £40 if you want to camp in the wood.",
+      "blanks": [
+        { "key": "17-1", "answer": "charge of" }
+      ]
+    },
+    {
+      "id": 18,
+      "speaker": "Jan",
+      "text": "Well, I'd ____ like to join the group.",
+      "blanks": [
+        { "key": "18-1", "answer": "certainly" }
+      ]
+    }
+  ]
+}

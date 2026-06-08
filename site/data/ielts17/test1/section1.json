@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "book": "ielts17",
+    "test": 1,
+    "section": 1,
+    "title": "C17-T1 Part 1",
+    "topic": "Buckworth Conservation Group"
+  },
+  "audio": {
+    "src": "assets/audio/ELT_IELTS17_t1_audio1.mp3"
+  },
+  "items": [
+    {
+      "id": 1,
+      "speaker": "Jan",
+      "text": "Oh hello. My name is Jan. Are you the right person to talk to about the Buckworth ____ Group?",
+      "blanks": [{ "key": "1-1", "answer": "conservation" }],
+      "translation": "你好，我叫 Jan。请问您是负责 Buckworth 保护小组相关事务的人吗？"
+    },
+    {
+      "id": 2,
+      "speaker": "Peter",
+      "text": "Yes, I'm Peter. I'm the ____.",
+      "blanks": [{ "key": "2-1", "answer": "secretary" }],
+      "translation": "是的，我是 Peter。我是这里的秘书。"
+    },
+    {
+      "id": 3,
+      "speaker": "Jan",
+      "text": "Good. I've just moved to this area, and I'm interested in ____. I was in a similar group where I used to live. Could you tell me something about your ____ please?",
+      "blanks": [
+        { "key": "3-1", "answer": "getting involved" },
+        { "key": "3-2", "answer": "activities" }
+      ],
+      "translation": "好的，我刚搬到这个地区，想参与进来。我以前住的地方也有一个类似的组织。能否请您介绍一下贵组织平时都开展哪些活动？"
+    },
+    {
+      "id": 4,
+      "speaker": "Peter",
+      "text": "Of course. Well, we have a ____ of regular activities and ____. One of the regular ones is trying to keep the beach free of litter. A few of us usually ____ a month on it, and it's awful how much there is to clear. I wish people would be more ____ and take it home with them.",
+      "blanks": [
+        { "key": "4-1", "answer": "mixture" },
+        { "key": "4-2", "answer": "special events" },
+        { "key": "4-3", "answer": "spend a couple of hours" },
+        { "key": "4-4", "answer": "responsible" }
+      ],
+      "translation": "当然。我们既有一系列常规活动，也会举办一些特别活动。常规活动之一就是努力保持海滩干净，没有垃圾。我们几个人通常每个月会花上几个小时来做这件事，可要清理的垃圾多得惊人。我真希望大家能更有责任感，把垃圾随身带走。"
+    },
+    {
+      "id": 5,
+      "speaker": "Peter",
+      "text": "I'm afraid not, as they're ____ from the beach itself. You can take them along the ____, though. And children are welcome.",
+      "blanks": [
+        { "key": "5-1", "answer": "banned" },
+        { "key": "5-2", "answer": "cliffs" }
+      ],
+      "translation": "恐怕不行，狗在海滩上是被禁止带入的。不过你可以带着它们沿着悬崖那一带走。小朋友是欢迎参加的。"
+    },
+    {
+      "id": 6,
+      "speaker": "Peter",
+      "text": "We also manage a ____, and there's a lot to do there all year round. For example, because it's a popular place to visit, we spend a lot of time looking after the ____ and making sure they're in ____ for walking.",
+      "blanks": [
+        { "key": "6-1", "answer": "nature reserve" },
+        { "key": "6-2", "answer": "paths" },
+        { "key": "6-3", "answer": "good condition" }
+      ],
+      "translation": "我们还管理着一处自然保护区，那里一年到头都有很多事情要做。比如说，因为这里是个很受欢迎的参观地，我们得花大量时间维护小径，确保它们的状态适合步行。"
+    },
+    {
+      "id": 7,
+      "speaker": "Jan",
+      "text": "I could certainly help with that.",
+      "blanks": [],
+      "translation": "这件事我当然可以帮忙。"
+    },
+    {
+      "id": 8,
+      "speaker": "Peter",
+      "text": "Good. And we have a programme of creating ____ there. We've just finished making and installing ____ for birds to use, and next we're going to work on encouraging insects — they're important for the ____ of the reserve.",
+      "blanks": [
+        { "key": "8-1", "answer": "new habitats" },
+        { "key": "8-2", "answer": "nesting boxes" },
+        { "key": "8-3", "answer": "biodiversity" }
+      ],
+      "translation": "好的。我们有一个在那片区域营造新栖息地的项目。我们刚做好并安装了一批供鸟类使用的巢箱，下一步要着手吸引昆虫——昆虫对保护区的生物多样性非常重要。"
+    },
+    {
+      "id": 9,
+      "speaker": "Peter",
+      "text": "Oh, and we're also ____ a project to identify the different species of ____ that visit the ____. You might be interested in taking part in that.",
+      "blanks": [
+        { "key": "9-1", "answer": "running" },
+        { "key": "9-2", "answer": "butterflies" },
+        { "key": "9-3", "answer": "reserve" }
+      ],
+      "translation": "哦，我们还在开展一个项目，专门识别造访这片保护区的不同种类的蝴蝶。你也许会对参加这个项目感兴趣。"
+    },
+    {
+      "id": 10,
+      "speaker": "Peter",
+      "text": "Another job we're doing at the reserve is replacing the wall on the southern side, between the car park area and our woodshed. It was ____ in a storm last month.",
+      "blanks": [{ "key": "10-1", "answer": "badly damaged" }],
+      "translation": "我们在保护区做的另一项工作，是更换南侧那堵墙——就是停车场和木棚之间那堵墙。它在上个月的一场暴风雨中严重损坏了。"
+    },
+    {
+      "id": 11,
+      "speaker": "Jan",
+      "text": "OK.",
+      "blanks": [],
+      "translation": "好的。"
+    },
+    {
+      "id": 12,
+      "speaker": "Peter",
+      "text": "Then as I said, we have ____ of events as well, both at the weekend, and during the week.",
+      "blanks": [{ "key": "12-1", "answer": "a programme" }],
+      "translation": "另外就像我刚才提到的，我们还有一系列活动安排，无论是周末还是工作日都有。"
+    },
+    {
+      "id": 13,
+      "speaker": "Jan",
+      "text": "Right. I presume you have guided walks? I'd like to get to know the ____, as I'm new to the area.",
+      "blanks": [{ "key": "13-1", "answer": "local countryside" }],
+      "translation": "好的。我猜你们应该有带向导的徒步活动吧？我想熟悉一下当地的乡村环境，毕竟我是刚搬来的。"
+    },
+    {
+      "id": 14,
+      "speaker": "Peter",
+      "text": "Yes, we do. The island's a great place to ____. It's quite small, and it's got a range of habitats. It's also an ideal location for seeing seals just off the ____, or even on the beach.",
+      "blanks": [
+        { "key": "14-1", "answer": "explore" },
+        { "key": "14-2", "answer": "coast" }
+      ],
+      "translation": "有的。那个小岛非常值得一去。它面积不大，却有各种各样的栖息地。同时也是一个观赏海豹的绝佳地点，就在近海海域，有时甚至会出现在海滩上。"
+    },
+    {
+      "id": 15,
+      "speaker": "Peter",
+      "text": "And of course it'll be wet walking across and back, so make sure your boots are ____.",
+      "blanks": [{ "key": "15-1", "answer": "waterproof" }],
+      "translation": "当然啦，来回都要涉水走，所以务必确保你的靴子是防水的。"
+    },
+    {
+      "id": 16,
+      "speaker": "Peter",
+      "text": "Great. Then later this month we're having a one-day ____ in Hopton Wood.",
+      "blanks": [{ "key": "16-1", "answer": "woodwork session" }],
+      "translation": "很好。本月晚些时候，我们还会在 Hopton Wood 举办一场为期一天的木工活动。"
+    },
+    {
+      "id": 17,
+      "speaker": "Peter",
+      "text": "There's a ____ £35, including lunch, or £40 if you want to camp in the wood.",
+      "blanks": [{ "key": "17-1", "answer": "charge of" }],
+      "translation": "活动收费 35 英镑，包含午餐；如果想在林子里露营，则要 40 英镑。"
+    },
+    {
+      "id": 18,
+      "speaker": "Jan",
+      "text": "Well, I'd ____ like to join the group.",
+      "blanks": [{ "key": "18-1", "answer": "certainly" }],
+      "translation": "嗯，我当然非常愿意加入这个小组。"
+    }
+  ]
+}

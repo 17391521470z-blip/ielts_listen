@@ -1,0 +1,36 @@
+# 测试截图
+artifacts/
+
+# 测试脚本
+tests/
+
+# 设计文档 & 计划
+docs/
+
+# AI 规范文件
+.trae/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 报错导出的临时文件
+ielts-errors-*.md
+
+# 设计参考截图（根目录）
+*.png
+
+# 根目录散落的音频（不提交，site/assets/audio/ 中的才是要部署的）
+/*.mp3
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Node（如果后续加构建工具）
+node_modules/

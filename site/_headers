@@ -1,17 +1,23 @@
 # Cloudflare Pages 缓存与安全头
 # 文档: https://developers.cloudflare.com/pages/configuration/headers/
 
-# ============ 首页 (短缓存，便于内容更新) ============
+# ============ 落地页 (短缓存，使用 Google Fonts) ============
 /index.html
   Cache-Control: public, max-age=3600
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; media-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; media-src 'self'; img-src 'self' data:; connect-src 'self'
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
 
+/practice.html
+  Cache-Control: public, max-age=3600
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; media-src 'self'; img-src 'self' data:; connect-src 'self'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+
 /guide.html
   Cache-Control: public, max-age=3600
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; media-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; media-src 'self'; img-src 'self' data:; connect-src 'self'
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
 

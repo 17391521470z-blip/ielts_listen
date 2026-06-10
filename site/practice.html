@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>雅思精听</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell" id="app">
+      <main class="stage" aria-live="polite">
+        <section class="view view--home" id="view-home">
+          <header class="home-hero">
+            <div class="wrap">
+              <div class="home-hero__content">
+                <div class="home-hero__logo" aria-hidden="true"></div>
+                <div class="home-hero__title">雅思听力精听工作台</div>
+                <div class="home-hero__subtitle">
+                  创造属于自己的知识库，让学习更高效
+                </div>
+
+                <div class="home-hero__pills" role="tablist" aria-label="快捷入口">
+                  <button class="pill is-active" type="button">剑10-剑20</button>
+                  <button class="pill" type="button">精听笔记</button>
+                  <button class="pill" type="button">精听分析</button>
+                  <button class="pill" type="button">本地缓存</button>
+                </div>
+              </div>
+            </div>
+          </header>
+
+          <div class="wrap home-body">
+            <section class="stats" aria-label="学习统计">
+              <div class="statCard">
+                <div class="statCard__label">练习句子</div>
+                <div class="statCard__value">176</div>
+              </div>
+              <div class="statCard">
+                <div class="statCard__label">已完成</div>
+                <div class="statCard__value">0</div>
+              </div>
+              <div class="statCard">
+                <div class="statCard__label">完成率</div>
+                <div class="statCard__value">0%</div>
+              </div>
+            </section>
+
+            <section class="home-section" aria-label="书本列表">
+              <div class="home-section__head">
+                <h2 class="h2">书本选择</h2>
+                <div class="hint">点击任意书本打开章节选择</div>
+              </div>
+              <div class="bookGrid" id="book-grid"></div>
+            </section>
+
+            <section class="home-section" aria-label="精听指南">
+              <div class="home-section__head">
+                <h2 class="h2">精听指南</h2>
+                <div class="hint">点击内容块进入指南页面</div>
+              </div>
+              <a class="guideCard" href="./guide.html">
+                <div class="guideCard__meta">
+                  <div class="guideCard__title">精听方法与流程</div>
+                  <div class="guideCard__desc">
+                    跟读 · 听写 · 纠错 · 复盘 · 笔记
+                  </div>
+                </div>
+              </a>
+            </section>
+
+            <section class="home-section is-hidden" aria-label="课程">
+              <div class="home-section__head">
+                <h2 class="h2">配套视频课程</h2>
+              </div>
+              <div class="courseGrid is-hidden">
+                <article class="courseCard">
+                  <div class="courseCard__icon courseCard__icon--purple" aria-hidden="true"></div>
+                  <div class="courseCard__title">全套雅思听力课程</div>
+                  <div class="courseCard__desc">从 0 到 8+ 的精听方法论与练习路径</div>
+                  <a class="courseCard__cta" href="#">点击查看</a>
+                </article>
+                <article class="courseCard">
+                  <div class="courseCard__icon courseCard__icon--pink" aria-hidden="true"></div>
+                  <div class="courseCard__title">全套雅思口语课程</div>
+                  <div class="courseCard__desc">Task 1 / Task 2 高分思路与表达模板</div>
+                  <a class="courseCard__cta" href="#">点击查看</a>
+                </article>
+                <article class="courseCard">
+                  <div class="courseCard__icon courseCard__icon--blue" aria-hidden="true"></div>
+                  <div class="courseCard__title">全套雅思阅读课程</div>
+                  <div class="courseCard__desc">3 大题型拆解 + 速度与准确率训练</div>
+                  <a class="courseCard__cta" href="#">点击查看</a>
+                </article>
+                <article class="courseCard">
+                  <div class="courseCard__icon courseCard__icon--green" aria-hidden="true"></div>
+                  <div class="courseCard__title">全套雅思写作课程</div>
+                  <div class="courseCard__desc">结构模板 + 逻辑展开 + 语言升级</div>
+                  <a class="courseCard__cta" href="#">点击查看</a>
+                </article>
+              </div>
+            </section>
+
+            <footer class="home-footer">
+              <div class="home-footer__links">
+                <a href="#" class="home-footer__link is-hidden">精听方法</a>
+                <span class="home-footer__sep is-hidden">|</span>
+                <a href="#" class="home-footer__link is-hidden">关注公众号获取更多资料</a>
+                <span class="home-footer__sep is-hidden">|</span>
+                <a href="#" class="home-footer__link">支持与反馈</a>
+              </div>
+            </footer>
+          </div>
+        </section>
+
+        <section class="view view--practice is-hidden" id="view-practice">
+          <div class="wrap practice-wrap">
+            <header class="practiceTop" aria-label="标题与音频播放器（静态）">
+              <div class="practiceTop__meta">
+                <h1 class="practiceTop__title" id="practice-title">精听练习</h1>
+                <p class="practiceTop__subtitle" id="practice-subtitle">
+                  地图馆游客问询 (Self-drive tour enquiry)
+                </p>
+              </div>
+              <div class="practiceTop__player">
+                <button class="playerUpload" type="button" id="upload-btn">
+                  <span class="playerUpload__dot" aria-hidden="true"></span>
+                  上传本地音频
+                </button>
+                <input type="file" id="upload-input" accept="audio/*" class="is-hidden" />
+                <div class="playerBar" role="group" aria-label="播放控制（静态）">
+                  <button class="playerBtn" type="button" aria-label="播放" id="player-btn">
+                    ▶
+                  </button>
+                  <span class="playerTime playerTime--cur" aria-hidden="true">0:00</span>
+                  <div class="playerTrack" aria-hidden="true">
+                    <div class="playerTrack__fill"></div>
+                    <div class="playerTrack__thumb"></div>
+                  </div>
+                  <span class="playerTime playerTime--end" aria-hidden="true">3:38</span>
+                  <div class="playerSpeedWrap">
+                    <button class="playerSpeed" type="button" aria-label="播放速度" aria-haspopup="true">1×</button>
+                    <ul class="playerSpeedMenu is-hidden" role="listbox" aria-label="播放速度选项">
+                      <li><button type="button" data-speed="0.75" role="option">0.75×</button></li>
+                      <li><button type="button" data-speed="1" role="option" class="is-active">1×</button></li>
+                      <li><button type="button" data-speed="1.25" role="option">1.25×</button></li>
+                      <li><button type="button" data-speed="1.5" role="option">1.5×</button></li>
+                      <li><button type="button" data-speed="1.75" role="option">1.75×</button></li>
+                      <li><button type="button" data-speed="2" role="option">2×</button></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </header>
+
+            <div class="practiceLayout">
+              <section class="card practiceLeft" aria-label="对话与填空列表">
+                <div class="practiceLeft__legend">
+                  <span class="legendChip legendChip--purple"
+                    >正确句子·自查·加速·跟读·翻译</span
+                  >
+                </div>
+
+                <ol class="dialogList">
+                  <li class="dialogItem">
+                    <div class="dialogRow">
+                      <div class="dialogTag">1. Jamie:</div>
+                      <div class="dialogCol">
+                        <div class="dialogText">
+                          Good morning, World Tours. My name is Jamie. How can I help you?
+                        </div>
+                      </div>
+                      <button class="dialogEye" type="button" aria-label="无译文" aria-pressed="false" disabled>
+                        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                          <path
+                            fill="currentColor"
+                            d="M12 5c5.5 0 9.6 4.6 10.8 6.2c.3.4.3 1 0 1.4C21.6 14.4 17.5 19 12 19S2.4 14.4 1.2 12.6c-.3-.4-.3-1 0-1.4C2.4 9.6 6.5 5 12 5Zm0 2C7.9 7 4.6 10.3 3.4 12c1.2 1.7 4.5 5 8.6 5s7.4-3.3 8.6-5C19.4 10.3 16.1 7 12 7Zm0 2.5A2.5 2.5 0 1 1 9.5 12A2.5 2.5 0 0 1 12 9.5Z"
+                          />
+                        </svg>
+                      </button>
+                    </div>
+                  </li>
+
+                  <li class="dialogItem">
+                    <div class="dialogRow">
+                      <div class="dialogTag">2. Andrea:</div>
+                      <div class="dialogCol">
+                        <div class="dialogText">
+                          Good morning. I want some information on
+                          <span class="blank blank--m"></span>
+                          in the USA. Could you send me a
+                          <span class="blank blank--s is-wrong">222</span>
+                          <span class="blank blank--m is-wrong">222</span>
+                          ?
+                        </div>
+                        <div class="dialogHint is-hidden">早上好，我想咨询一下美国的自驾游，并索要一份手册。</div>
+                      </div>
+                      <button class="dialogEye" type="button" aria-label="显示译文" aria-pressed="false">
+                        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                          <path
+                            fill="currentColor"
+                            d="M12 5c5.5 0 9.6 4.6 10.8 6.2c.3.4.3 1 0 1.4C21.6 14.4 17.5 19 12 19S2.4 14.4 1.2 12.6c-.3-.4-.3-1 0-1.4C2.4 9.6 6.5 5 12 5Zm0 2C7.9 7 4.6 10.3 3.4 12c1.2 1.7 4.5 5 8.6 5s7.4-3.3 8.6-5C19.4 10.3 16.1 7 12 7Zm0 2.5A2.5 2.5 0 1 1 9.5 12A2.5 2.5 0 0 1 12 9.5Z"
+                          />
+                        </svg>
+                      </button>
+                    </div>
+                  </li>
+
+                  <li class="dialogItem">
+                    <div class="dialogRow">
+                      <div class="dialogTag">3. Jamie:</div>
+                      <div class="dialogCol">
+                        <div class="dialogText">
+                          Of course. Could I have your name please?
+                        </div>
+                      </div>
+                      <button class="dialogEye" type="button" aria-label="无译文" aria-pressed="false" disabled>
+                        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                          <path
+                            fill="currentColor"
+                            d="M12 5c5.5 0 9.6 4.6 10.8 6.2c.3.4.3 1 0 1.4C21.6 14.4 17.5 19 12 19S2.4 14.4 1.2 12.6c-.3-.4-.3-1 0-1.4C2.4 9.6 6.5 5 12 5Zm0 2C7.9 7 4.6 10.3 3.4 12c1.2 1.7 4.5 5 8.6 5s7.4-3.3 8.6-5C19.4 10.3 16.1 7 12 7Zm0 2.5A2.5 2.5 0 1 1 9.5 12A2.5 2.5 0 0 1 12 9.5Z"
+                          />
+                        </svg>
+                      </button>
+                    </div>
+                  </li>
+                </ol>
+
+                <div class="practiceLeft__footer is-hidden" aria-hidden="true">
+                  <div class="practiceDots">
+                    <span class="dot dot--blue"></span>
+                    <span class="dot__label">精听文本</span>
+                    <span class="dot dot--gray"></span>
+                    <span class="dot__label">完成度</span>
+                    <span class="dot dot--purple"></span>
+                    <span class="dot__label">听力热词</span>
+                  </div>
+                  <div class="practicePager">
+                    <span class="pagerBtn"></span>
+                    <span class="pagerBtn is-active"></span>
+                    <span class="pagerBtn"></span>
+                  </div>
+                </div>
+              </section>
+
+              <aside class="practiceRight" aria-label="快捷键与操作">
+                <div class="card shortcutCard">
+                  <div class="shortcutCard__title">快捷操作</div>
+                  <div class="shortcutItem">
+                    <div class="shortcutKey">空格键</div>
+                    <div class="shortcutDesc">播放 / 暂停</div>
+                  </div>
+                  <div class="shortcutItem">
+                    <div class="shortcutKey">Shift</div>
+                    <div class="shortcutDesc">跳至下一填空</div>
+                  </div>
+                  <div class="shortcutItem">
+                    <div class="shortcutKey">Alt + ← / →</div>
+                    <div class="shortcutDesc">音频快退/快进 5 秒</div>
+                  </div>
+                </div>
+
+                <div class="card actionCard">
+                  <button class="actionBig actionBig--green" type="button" id="submit-check">
+                    <span class="actionBig__icon" aria-hidden="true">✓</span>
+                    提交并校对答案
+                  </button>
+                  <button class="actionBig actionBig--blue is-hidden" type="button">
+                    <span class="actionBig__icon" aria-hidden="true">⏩</span>
+                    调整播放速度
+                  </button>
+                  <button class="actionBig actionBig--soft" type="button" id="show-all-translations" aria-pressed="false">
+                    <span class="actionBig__icon" aria-hidden="true">📝</span>
+                    <span class="actionBig__label">原文对照</span>
+                  </button>
+
+                  <button class="actionBig actionBig--reset" type="button" id="reset-all">
+                    <span class="actionBig__icon" aria-hidden="true">↺</span>
+                    重置全文
+                  </button>
+
+                  <button class="actionBig actionBig--purple" type="button" id="back-home">
+                    <span class="actionBig__icon" aria-hidden="true">⌂</span>
+                    返回主页
+                  </button>
+                </div>
+
+                <div class="scoreLine is-hidden" aria-hidden="true">
+                  <span class="scoreLabel">得分</span>
+                  <span class="scoreValue" id="score-value">0 / 0</span>
+                </div>
+              </aside>
+            </div>
+
+            <section class="errorBook is-hidden" id="error-book" aria-label="错题本">
+              <header class="errorBook__head">
+                <div class="errorBook__title">
+                  <span class="errorBook__emoji" aria-hidden="true">📓</span>
+                  <span>错题本</span>
+                  <span class="errorBook__sep" aria-hidden="true">·</span>
+                  <span class="errorBook__sub">完整原文 + 听力易错聚焦</span>
+                </div>
+                <div class="errorBook__actions">
+                  <button class="errorBook__btn" id="clear-errors" type="button">
+                    <span aria-hidden="true">🗑</span>
+                    <span>清空错题</span>
+                  </button>
+                  <button class="errorBook__btn errorBook__btn--primary" id="export-errors" type="button">
+                    <span aria-hidden="true">🎤</span>
+                    <span>导出笔记</span>
+                  </button>
+                </div>
+              </header>
+              <div class="errorBook__list" id="error-list"></div>
+              <div class="errorBook__empty is-hidden" id="error-empty">
+                <span class="errorBook__emptyIcon" aria-hidden="true">✨</span>
+                没有错题，太棒了！
+              </div>
+            </section>
+          </div>
+        </section>
+      </main>
+
+      <div class="modal is-hidden" id="modal" role="dialog" aria-modal="true">
+        <div class="modal__backdrop" data-close="true"></div>
+        <div class="modal__panel" role="document">
+          <div class="modal__header">
+            <div class="modal__title" id="modal-title">未选择书本</div>
+            <button class="modal__close" type="button" id="modal-close" aria-label="关闭">
+              <span aria-hidden="true">×</span>
+            </button>
+          </div>
+
+          <div class="modal__body" id="modal-body">
+            <div class="testRow" data-test="1">
+              <div class="testRow__label">Test 1</div>
+              <div class="testRow__sections">
+                <button class="sectionPill" type="button" data-section="1">Section 1</button>
+                <button class="sectionPill" type="button" data-section="2">Section 2</button>
+                <button class="sectionPill" type="button" data-section="3">Section 3</button>
+                <button class="sectionPill" type="button" data-section="4">Section 4</button>
+              </div>
+            </div>
+            <div class="testRow" data-test="2">
+              <div class="testRow__label">Test 2</div>
+              <div class="testRow__sections">
+                <button class="sectionPill" type="button" data-section="1">Section 1</button>
+                <button class="sectionPill" type="button" data-section="2">Section 2</button>
+                <button class="sectionPill" type="button" data-section="3">Section 3</button>
+                <button class="sectionPill" type="button" data-section="4">Section 4</button>
+              </div>
+            </div>
+            <div class="testRow" data-test="3">
+              <div class="testRow__label">Test 3</div>
+              <div class="testRow__sections">
+                <button class="sectionPill" type="button" data-section="1">Section 1</button>
+                <button class="sectionPill" type="button" data-section="2">Section 2</button>
+                <button class="sectionPill" type="button" data-section="3">Section 3</button>
+                <button class="sectionPill" type="button" data-section="4">Section 4</button>
+              </div>
+            </div>
+            <div class="testRow" data-test="4">
+              <div class="testRow__label">Test 4</div>
+              <div class="testRow__sections">
+                <button class="sectionPill" type="button" data-section="1">Section 1</button>
+                <button class="sectionPill" type="button" data-section="2">Section 2</button>
+                <button class="sectionPill" type="button" data-section="3">Section 3</button>
+                <button class="sectionPill" type="button" data-section="4">Section 4</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./assets/app.js"></script>
+  </body>
+</html>
